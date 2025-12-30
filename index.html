@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>screen.saver</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- STATUS BAR -->
+    <div class="status-bar" id="statusBar">
+        <div id="time">--:--</div>
+        <div class="battery">
+            <div class="battery-icon"><div class="battery-level"></div></div>
+            <span>70%</span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <div class="header">screen.saver</div>
+
+    <!-- UPLOAD AREA -->
+    <div class="upload-area" id="uploadArea">
+        <span class="upload-text">
+            <i>upload or drop your screensaver here</i><br>
+            <i>(gif, png, jpg, jpeg)</i><br>
+            <button type="button" class="default-btn" id="defaultBtn">
+                <i>use default</i>
+            </button>
+        </span>
+
+        <img class="preview" id="previewImage">
+        <button class="fullscreen-btn" id="fullscreenBtn"><i>fullscreen</i></button>
+    </div>
+
+    <input type="file" id="fileInput" accept="image/*" hidden>
+
+    <!-- SETTINGS BUTTON -->
+    <div class="settings-btn" id="settingsBtn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33a1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+    </div>
+
+    <!-- SETTINGS PANEL -->
+    <div class="settings-panel" id="settingsPanel">
+        <div class="setting">
+            <span>top ui position</span>
+            <div class="switch" id="uiSwitch"></div>
+        </div>
+        <div class="setting">
+            <span>appearance</span>
+            <div class="switch" id="themeSwitch"></div>
+        </div>
+        <div class="setting">
+            <span>clock layout</span>
+            <div class="switch" id="clockSwitch"></div>
+        </div>
+        <div class="setting">
+            <span>bg music</span>
+            <div class="switch" id="musicSwitch"></div>
+        </div>
+    </div>
+
+</div>
+
+<audio id="bgMusic" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
